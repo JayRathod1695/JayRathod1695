@@ -25,7 +25,7 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**FlowMind**](https://github.com/JayRathod1695/FlowMind) | Agentic MCP gateway that plans tasks, routes 137+ tools & streams via SSE | `TypeScript` `FastAPI` `MCP` |
-| [**agyflow**](https://github.com/JayRathod1695/agyflow) | Deterministic agent workflow orchestrator for autonomous CLI pipelines | `Python` `CLI` `Agents` |
+| [**ZERO-Labs**](https://github.com/JayRathod1695/ZERO-Labs) ([Demo](https://lnkd.in/p/dvH723Ds)) | 100% local full-duplex Voice AI on Apple M1 (8GB) — 713.8 ms best E2E & <=50ms barge-in | `Python` `MLX` `CoreML` |
 | [**PaperScout**](https://github.com/JayRathod1695/PaperScout) | AI paper triage & discovery — PDF to verdict + 8 ranked papers via email | `Next.js` `FastAPI` `Supabase` |
 | [**Skill_Spell**](https://github.com/JayRathod1695/Elements-HackSpire2025) | AI learning platform with local LLMs (Ollama), RAG, OCR & YT transcription | `TypeScript` `Python` `Ollama` |
 | [**Voice**](https://github.com/JayRathod1695/Voice) | Background AI voice assistant with live screen awareness | `Python` `Vision` `Voice` |
